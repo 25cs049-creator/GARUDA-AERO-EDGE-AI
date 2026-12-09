@@ -153,3 +153,9 @@ if __name__ == "__main__":
         socketio.run(app, debug=True)
     else:
         app.run(debug=True)
+
+if socketio is not None :
+    socketio.run(app, debug=True)
+else:
+    app.run()
+
